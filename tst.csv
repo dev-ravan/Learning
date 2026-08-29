@@ -1,0 +1,57 @@
+Week,Day,Duration,Task 1,Task 2,Task 3,Status
+1,Mon,2h,"var, let, const","Scope (Global, Function, Block)","Notes",FALSE
+1,Tue,2h,"Hoisting","Temporal Dead Zone (TDZ)","Practice",FALSE
+1,Wed,2h,"Execution Context","Memory Creation & Execution Phase","Exercises",FALSE
+1,Thu,2h,"Call Stack","Function Invocation & Stack Frames","Practice",FALSE
+1,Fri,2h,"Closures","Lexical Scope & Scope Chain","Exercises",FALSE
+1,Sat,2h,"Event Loop","Callbacks & setTimeout","Practice",FALSE
+1,Sun,2h,"Weekly Revision","Interview Questions","Notes",FALSE
+2,Mon,2h,"Objects","Methods & this","Practice",FALSE
+2,Tue,2h,"Functions","Function Expressions & Arrow Functions","Exercises",FALSE
+2,Wed,2h,"Arrays","map, filter, reduce","Practice",FALSE
+2,Thu,2h,"Promises","then, catch, finally","Exercises",FALSE
+2,Fri,2h,"Async/Await","Error Handling","Practice",FALSE
+2,Sat,2h,"Fetch API","Build API Demo","Review",FALSE
+2,Sun,2h,"Revision","Mock Interview","Notes",FALSE
+3,Mon,2h,"ES6 Features","Destructuring, Spread & Rest","Practice",FALSE
+3,Tue,2h,"Modules","Import & Export","Exercises",FALSE
+3,Wed,2h,"DOM Manipulation","Events","Practice",FALSE
+3,Thu,2h,"Local Storage","Session Storage","Exercises",FALSE
+3,Fri,2h,"JavaScript Coding Problems","Arrays & Strings","Practice",FALSE
+3,Sat,2h,"Mini Project","Todo App (Vanilla JS)","Review",FALSE
+3,Sun,2h,"Revision","Interview Questions","Notes",FALSE
+4,Mon,2h,"React Introduction","JSX","Practice",FALSE
+4,Tue,2h,"Components","Props","Exercises",FALSE
+4,Wed,2h,"State","useState","Practice",FALSE
+4,Thu,2h,"Events","Conditional Rendering","Exercises",FALSE
+4,Fri,2h,"Lists & Keys","Forms","Practice",FALSE
+4,Sat,2h,"Notes App","React Project","Review",FALSE
+4,Sun,2h,"Revision","Interview Questions","Notes",FALSE
+5,Mon,2h,"useEffect","Lifecycle","Practice",FALSE
+5,Tue,2h,"useRef","DOM Access","Exercises",FALSE
+5,Wed,2h,"Custom Hooks","Hook Rules","Practice",FALSE
+5,Thu,2h,"useMemo","Performance Optimization","Exercises",FALSE
+5,Fri,2h,"useCallback","Performance Optimization","Practice",FALSE
+5,Sat,2h,"Context API","Global State","Review",FALSE
+5,Sun,2h,"Revision","Mock Interview","Notes",FALSE
+6,Mon,2h,"Next.js Introduction","App Router","Practice",FALSE
+6,Tue,2h,"Layouts","Nested Layouts","Exercises",FALSE
+6,Wed,2h,"Dynamic Routes","Route Params","Practice",FALSE
+6,Thu,2h,"Server Components","Client Components","Exercises",FALSE
+6,Fri,2h,"Data Fetching","Loading & Error UI","Practice",FALSE
+6,Sat,2h,"Dashboard UI","Next.js Project","Review",FALSE
+6,Sun,2h,"Revision","Interview Questions","Notes",FALSE
+7,Mon,2h,"Node.js","Modules & File System","Practice",FALSE
+7,Tue,2h,"Express.js","Routing","Exercises",FALSE
+7,Wed,2h,"REST API","CRUD Operations","Practice",FALSE
+7,Thu,2h,"Middleware","Custom Middleware","Exercises",FALSE
+7,Fri,2h,"Authentication","JWT","Practice",FALSE
+7,Sat,2h,"Auth API","Backend Project","Review",FALSE
+7,Sun,2h,"Revision","Interview Questions","Notes",FALSE
+8,Mon,2h,"PostgreSQL","Database Design","Practice",FALSE
+8,Tue,2h,"SQL CRUD","Joins & Queries","Exercises",FALSE
+8,Wed,2h,"Prisma ORM","Models & Migrations","Practice",FALSE
+8,Thu,2h,"Frontend + Backend Integration","API Integration","Build",FALSE
+8,Fri,2h,"Deployment","Vercel, Render & Railway","Practice",FALSE
+8,Sat,2h,"Final Full Stack Project","Testing & Refactoring","Review",FALSE
+8,Sun,2h,"Mock Interview","Resume Review & Job Applications","Complete",FALSE

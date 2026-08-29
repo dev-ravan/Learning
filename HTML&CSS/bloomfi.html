@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+
+    <title>BloomFi</title>
+  </head>
+  <body>
+    <!-- Header -->
+    <div class="page">
+      <header class="header">
+        <h3 class="logo">BloomFi</h3>
+        <nav class="navbar">
+          <a href="#" class="nav">USD bloom</a>
+          <a href="#" class="nav">Business</a>
+          <a href="#" class="nav">Treasury</a>
+          <a href="#" class="nav">Developers</a>
+          <a href="#" class="nav">Join us</a>
+        </nav>
+        <button class="launch-beta-btn">Launch BETA</button>
+        <!-- Mobile Menu -->
+        <button class="menu-button" onclick="openSidebar()">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="lucide lucide-menu-icon lucide-menu"
+          >
+            <path d="M4 5h16" />
+            <path d="M4 12h16" />
+            <path d="M4 19h16" />
+          </svg>
+        </button>
+      </header>
+      <nav class="sidebar">
+        <a href="#" class="nav">USD bloom</a>
+        <a href="#" class="nav">Business</a>
+        <a href="#" class="nav">Treasury</a>
+        <a href="#" class="nav">Developers</a>
+        <a href="#" class="nav">Join us</a>
+        <a onclick="closeSidebar()" href="#" class="nav"
+          ><svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="lucide lucide-x-icon lucide-x"
+          >
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" /></svg
+        ></a>
+      </nav>
+      <!-- Hero -->
+      <div class="hero">
+        <!-- title -->
+        <h2>Where Money Grows</h2>
+        <p>
+          A programmable, utility‑driven stable token designed for native value
+          accrual and seamless integration into DeFi.
+        </p>
+        <p>
+          Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quos nam
+          nesciunt, assumenda vel repellat laboriosam aspernatur fugit sapiente
+          ea vero culpa quis, natus vitae suscipit iusto tempora laborum
+          doloremque. Possimus.
+        </p>
+        <button class="try-now-btn">Try it now</button>
+      </div>
+    </div>
+    <!-- What is bloomifi? -->
+    <div class="bloomfi">
+      <div class="left-bloom">
+        <h2>What is USD Bloom?</h2>
+        <button class="try-now-btn">Explore Now</button>
+      </div>
+      <p>
+        USD Bloom is a yield‑bearing stablecoin that helps your capital grow
+        while staying pegged to the U.S. dollar. Lorem ipsum dolor sit, amet
+        consectetur adipisicing elit. Quos nam nesciunt, assumenda vel repellat
+        laboriosam aspernatur fugit sapiente ea vero culpa quis, natus vitae
+        suscipit iusto tempora laborum doloremque. Possimus.
+      </p>
+    </div>
+    <!-- Grid -->
+    <div class="grid-features">
+      <div class="feature-card card1">
+        <h2>Capital that grows</h2>
+        <p>
+          Earn passive income as your stablecoins are deployed into
+          high‑performing DeFi protocols.
+        </p>
+      </div>
+      <div class="feature-card">
+        <h2>Always liquid, always stable</h2>
+
+        <p>
+          Stay fully dollar‑pegged with instant access to your funds — no
+          lockups or delays.
+        </p>
+      </div>
+      <div class="feature-card">
+        <h2>Capital that grows</h2>
+        <p>
+          Earn passive income as your stablecoins are deployed into
+          high‑performing DeFi protocols.
+        </p>
+      </div>
+    </div>
+    <!-- Scripts -->
+     <script src="./script.js"></script>
+  </body>
+</html>
