@@ -1,0 +1,34 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins&display=swap");
+@import "tailwindcss";
+
+@theme {
+  /* Colors */
+  --color-primary: #2c2843;
+  --color-background: #f5f4f7;
+  --color-surface: #dcd9f3;
+  --color-blur-surface: #dcd9f3a9;
+  --color-text: #333;
+  --color-muted: #808080;
+
+  /* Font */
+  --font-poppins: "Poppins", sans-serif;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-poppins);
+  }
+}
+
+@layer components {
+  .nav-link {
+    @apply relative text-gray-600
+      after:absolute after:-bottom-1 after:left-0
+      after:h-0.5 after:w-full
+      after:origin-left after:scale-x-0
+      after:bg-primary
+      after:transition-transform after:duration-200
+      hover:text-primary
+      hover:after:scale-x-100;
+  }
+}

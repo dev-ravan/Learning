@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tailwindcss-Learning</title>
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="flex h-16 justify-between items-center px-3 bg-white">
+      <!-- Logo -->
+      <h1 class="text-2xl text-primary font-bold">BloomFi</h1>
+      <!-- Nav -->
+      <nav class="hidden md:flex list-none gap-4 text-sm tracking-wider cursor-pointer text-gray-500">
+        <li class="nav-link"><a href="#">USD bloom</a></li>
+        <li class="nav-link"><a href="#">Business</a></li>
+        <li class="nav-link"><a href="#">Treasury</a></li>
+        <li class="nav-link"><a href="#">Developers</a></li>
+        <li class="nav-link"><a href="#">Join us</a></li>
+      </nav>
+      <!-- Launch BETA -->
+      <button 
+        class="hidden bg-primary text-white text-sm py-2 px-3 rounded-md cursor-pointer border border-transparent hover:border-primary hover:bg-white hover:text-primary transition-colors md:inline-block"
+      >Launch BETA</button>
+      <!-- Menu -->
+      <button
+        class="bg-primary text-white text-sm py-2 px-3 rounded-md cursor-pointer border border-transparent hover:border-primary hover:bg-white hover:text-primary transition-colors md:hidden"
+      >
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="14"
+          height="14"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          class="lucide lucide-menu-icon lucide-menu"
+        >
+          <path d="M4 5h16" />
+          <path d="M4 12h16" />
+          <path d="M4 19h16" />
+        </svg>
+      </button>
+    </header>
+    <!-- Side menu for mobile -->
+     <!-- Nav -->
+      <nav class="flex flex-col fixed right-0 top-0 bottom-0 w-3xs 
+      bg-surface list-none gap-4 text-sm tracking-wider 
+      cursor-pointer text-gray-500 items-center justify-center md:hidden">
+        <li class="nav-link"><a href="#">USD bloom</a></li>
+        <li class="nav-link"><a href="#">Business</a></li>
+        <li class="nav-link"><a href="#">Treasury</a></li>
+        <li class="nav-link"><a href="#">Developers</a></li>
+        <li class="nav-link"><a href="#">Join us</a></li>
+        <li class="nav-link"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x-icon lucide-x"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></li>
+      </nav>
+    <!-- Hero -->
+    <!-- What is bloomfi? -->
+    <!-- Features grid -->
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
