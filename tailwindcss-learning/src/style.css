@@ -31,4 +31,9 @@
       hover:text-primary
       hover:after:scale-x-100;
   }
+  .grid-card {
+    @apply flex flex-col relative min-h-60
+    justify-between p-4 bg-teal-200 
+    rounded-2xl text-lg text-gray-500 after:absolute after:top-0 after:left-6 after:h-1 after:bg-primary after:w-1/2 after:rounded-b-lg;
+  }
 }

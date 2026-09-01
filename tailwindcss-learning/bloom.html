@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tailwindcss-Learning</title>
+  </head>
+  <body class="px-4">
+    <!-- Header -->
+    <header class="flex h-16 justify-between items-center px-3 bg-white">
+      <!-- Logo -->
+      <h1 class="text-2xl text-primary font-bold">BloomFi</h1>
+      <!-- Nav -->
+      <nav class="hidden md:flex list-none gap-4 text-sm tracking-wider cursor-pointer text-gray-500">
+        <li class="nav-link"><a href="#">USD bloom</a></li>
+        <li class="nav-link"><a href="#">Business</a></li>
+        <li class="nav-link"><a href="#">Treasury</a></li>
+        <li class="nav-link"><a href="#">Developers</a></li>
+        <li class="nav-link"><a href="#">Join us</a></li>
+      </nav>
+      <!-- Launch BETA -->
+      <button 
+        class="hidden bg-primary text-white text-sm py-2 px-4 rounded-full cursor-pointer border border-transparent hover:border-primary hover:bg-white hover:text-primary transition-colors md:inline-block"
+      >Launch BETA</button>
+      <!-- Menu -->
+      <button
+        class="js-open-menu bg-primary text-white text-sm py-2 px-3 rounded-md cursor-pointer border border-transparent hover:border-primary hover:bg-white hover:text-primary transition-colors md:hidden"
+      >
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="14"
+          height="14"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          class="lucide lucide-menu-icon lucide-menu"
+        >
+          <path d="M4 5h16" />
+          <path d="M4 12h16" />
+          <path d="M4 19h16" />
+        </svg>
+      </button>
+    </header>
+    <!-- Side menu for mobile -->
+     <!-- Nav -->
+      <nav class="js-sidebar hidden flex-col fixed right-0 top-0 h-screen w-3xs
+      bg-surface list-none gap-4 text-sm tracking-wider
+      cursor-pointer text-gray-500 items-center justify-center md:hidden">
+        <li class="nav-link"><a href="#">USD bloom</a></li>
+        <li class="nav-link"><a href="#">Business</a></li>
+        <li class="nav-link"><a href="#">Treasury</a></li>
+        <li class="nav-link"><a href="#">Developers</a></li>
+        <li class="nav-link"><a href="#">Join us</a></li>
+        <li class="js-close-menu nav-link"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x-icon lucide-x"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></li>
+      </nav>
+    <!-- Hero -->
+     <div class="flex flex-col bg-linear-65 from-primary to-teal-500 min-h-[calc(100dvh-4rem)] w-full p-3 rounded-md justify-center items-center text-white text-center space-y-4">
+        <!-- title -->
+        <h2 class="text-5xl font-bold">Where Money Grows</h2>
+        <p class="text-md text-shadow-fuchsia-50 md:max-w-3xl">
+          A programmable, utility‑driven stable token designed for native value
+          accrual and seamless integration into DeFi.  Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quos nam
+          nesciunt, assumenda vel repellat laboriosam aspernatur fugit sapiente
+          ea vero culpa quis, natus vitae suscipit iusto tempora laborum
+          doloremque. Possimus.
+        </p>
+        <button class="bg-primary text-white text-sm py-2 px-4 rounded-full 
+        cursor-pointer border border-transparent hover:border-primary 
+        hover:bg-white hover:text-primary transition-colors">Try it now</button>
+      </div>
+    <!-- What is bloomfi? -->
+     <div class="flex flex-col gap-3 items-center md:items-start text-center md:text-start md:flex-row py-6">
+      <div class="flex flex-col items-center md:items-start flex-1 gap-3">
+        <h2 class="text-3xl font-bold">What is USD Bloom?</h2>
+        <button class="bg-primary text-white text-sm py-2 px-4 rounded-full
+        cursor-pointer border border-transparent hover:border-primary 
+        hover:bg-white hover:text-primary transition-colors">Explore Now</button>
+      </div>
+      <p class="text-md text-gray-500 flex-1">
+        USD Bloom is a yield‑bearing stablecoin that helps your capital grow
+        while staying pegged to the U.S. dollar. Lorem ipsum dolor sit, amet
+        consectetur adipisicing elit. Quos nam nesciunt, assumenda vel repellat
+        laboriosam aspernatur fugit sapiente ea vero culpa quis, natus vitae
+        suscipit iusto tempora laborum doloremque. Possimus.
+      </p>
+    </div>
+    <!-- Features grid -->
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
