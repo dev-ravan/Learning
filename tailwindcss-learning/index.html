@@ -9,14 +9,14 @@
   </head>
   <body class="px-4">
     <!-- Header -->
-    <header class="flex h-16 justify-between items-center px-3 bg-white md:sticky md:top-0">
+    <header class="flex h-16 justify-between items-center px-3 z-1000 bg-white md:sticky md:top-0">
       <!-- Logo -->
       <h1 class="text-2xl text-primary font-bold">BloomFi</h1>
       <!-- Nav -->
       <nav class="hidden md:flex list-none gap-4 text-sm tracking-wider cursor-pointer text-gray-500">
-        <li class="nav-link"><a href="#">USD bloom</a></li>
-        <li class="nav-link"><a href="#">Business</a></li>
-        <li class="nav-link"><a href="#">Treasury</a></li>
+        <li class="nav-link"><a href="#home">Home</a></li>
+        <li class="nav-link"><a href="#usd-bloom">USD bloom</a></li>
+        <li class="nav-link"><a href="#features">Treasury</a></li>
         <li class="nav-link"><a href="#">Developers</a></li>
         <li class="nav-link"><a href="#">Join us</a></li>
       </nav>
@@ -51,15 +51,15 @@
       <nav class="js-sidebar hidden flex-col fixed right-0 top-0 h-screen w-3xs
       bg-surface list-none gap-4 text-sm tracking-wider
       cursor-pointer text-gray-500 items-center justify-center md:hidden">
-        <li class="nav-link"><a href="#">USD bloom</a></li>
-        <li class="nav-link"><a href="#">Business</a></li>
-        <li class="nav-link"><a href="#">Treasury</a></li>
+        <li class="nav-link"><a href="#home">Home</a></li>
+        <li class="nav-link"><a href="#usd-bloom">USD bloom</a></li>
+        <li class="nav-link"><a href="features">Treasury</a></li>
         <li class="nav-link"><a href="#">Developers</a></li>
         <li class="nav-link"><a href="#">Join us</a></li>
         <li class="js-close-menu nav-link"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x-icon lucide-x"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></li>
       </nav>
     <!-- Hero -->
-     <div class="flex flex-col bg-linear-65 from-primary to-teal-500 min-h-[calc(100dvh-4rem)] w-full p-3 rounded-2xl justify-center items-center text-white text-center space-y-4">
+     <div id="home" class="flex flex-col bg-linear-65 from-primary to-teal-500 min-h-[calc(100dvh-4rem)] w-full p-3 rounded-2xl justify-center items-center text-white text-center space-y-4">
         <!-- title -->
         <h2 class="text-5xl font-bold">Where Money Grows</h2>
         <p class="text-md text-shadow-fuchsia-50 md:max-w-3xl">
@@ -74,7 +74,7 @@
         hover:bg-white hover:text-primary transition-colors">Try it now</button>
       </div>
     <!-- What is bloomfi? -->
-     <div class="flex flex-col gap-3 items-center md:items-start text-center md:text-start md:flex-row py-12">
+     <div id="usd-bloom" class="flex flex-col gap-3 items-center md:items-start text-center md:text-start md:flex-row py-12">
       <div class="flex flex-col items-center md:items-start flex-1 gap-3">
         <h2 class="text-3xl font-bold">What is USD Bloom?</h2>
         <button class="bg-primary text-white text-sm py-2 px-4 rounded-full
@@ -90,7 +90,7 @@
       </p>
     </div>
      <!-- Features grid -->
-    <div class="grid grid-cols-1 gap-3 md:grid-cols-2 lg:grid-cols-4">
+    <div id="features" class="grid grid-cols-1 gap-3 md:grid-cols-2 lg:grid-cols-4">
       <div class="grid-card md:col-span-2">
         <h2  class="text-2xl font-bold text-primary">Capital that grows</h2>
         <p>
