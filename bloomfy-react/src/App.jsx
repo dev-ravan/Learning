@@ -1,18 +1,10 @@
-import { FeaturesGrid } from "./components/FeaturesGrid"
-import { Header } from "./components/Header"
-import { Hero } from "./components/Hero"
-import { Sidebar } from "./components/Sidebar"
-import { UsdBloom } from "./components/UsdBloom"
+import CounterPage from "./pages/CounterPage"
 
 
 const App = () => {
   return (
     <>
-      <Header/>
-      <Sidebar/>
-      <Hero/>
-      <UsdBloom/>
-      <FeaturesGrid/>
+      <CounterPage/>
     </>
   )
 }
