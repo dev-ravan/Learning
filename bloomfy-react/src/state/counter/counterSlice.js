@@ -8,18 +8,21 @@ const counterSlice = createSlice({
   name: "counter",
   initialState,
   reducers: {
-    increement: (state) => {
+    increment: (state) => {
       state.value += 1;
     },
-    decreement: (state) => {
+    decrement: (state) => {
       state.value -= 1;
     },
-    addedBy: (state,action) => {
+    incrementBy:(state,action)=>{
       state.value += action.payload;
+    },
+    decrementBy:(state,action)=>{
+      state.value -= action.payload;
     },
   },
 });
 
-export const {increement,decreement,addedBy} = counterSlice.actions;
+export const {increment,decrement,incrementBy,decrementBy} = counterSlice.actions;
 
 export default counterSlice.reducer;
