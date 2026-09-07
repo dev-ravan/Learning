@@ -47,7 +47,6 @@ const RegisterPage = () => {
     if (!registerForm.email.trim()) {
       newErrors.email = "Email is required";
     }
-
     if (!registerForm.gender) {
       newErrors.gender = "Please select your gender";
     }
