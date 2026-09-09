@@ -18,8 +18,10 @@ export interface ProductResponse {
 }
 
 interface ProductsState {
-  products: Product[] | [];
+  products: Product[];
+  selectedProduct: Product | null;
   loading: boolean;
+  detailLoading: boolean;
   error: string | null;
 }
 
@@ -37,16 +39,34 @@ export const fetchProducts = createAsyncThunk(
   },
 );
 
+export const fetchProductById = createAsyncThunk(
+  "products/fetchProductById",
+  async (id: string, { rejectWithValue }) => {
+    const response = await fetch(`https://dummyjson.com/products/${id}`);
+    if (!response.ok) {
+      return rejectWithValue("Unable to fetch product");
+    }
+    const data: Product = await response.json();
+    return data;
+  },
+);
+
 const initialState: ProductsState = {
   products: [],
+  selectedProduct: null,
   loading: false,
+  detailLoading: false,
   error: null,
 };
 
 const productsSlice = createSlice({
   name: "products",
   initialState,
-  reducers: {},
+  reducers: {
+    clearSelectedProduct: (state) => {
+      state.selectedProduct = null;
+    },
+  },
   extraReducers: (builder) => {
     builder
       .addCase(fetchProducts.pending, (state) => {
@@ -61,7 +81,21 @@ const productsSlice = createSlice({
         state.loading = false;
         state.error = action.payload as string;
       });
+
+    builder
+      .addCase(fetchProductById.pending, (state) => {
+        state.detailLoading = true;
+        state.error = null;
+      })
+      .addCase(fetchProductById.fulfilled, (state, action) => {
+        state.detailLoading = false;
+        state.selectedProduct = action.payload;
+      })
+      .addCase(fetchProductById.rejected, (state, action) => {
+        state.detailLoading = false;
+        state.error = action.payload as string;
+      });
   },
 });
-
+export const { clearSelectedProduct } = productsSlice.actions;
 export default productsSlice.reducer;
