@@ -11,12 +11,11 @@ const router = createBrowserRouter([
   {
     path: "/products",
     element: <ProductsPage />,
-    children: [
-      {
-        path: ":id",
-        element: <ProductsDetailPage />,
-      },
-    ],
+  },
+
+  {
+    path: "/products/:id",
+    element: <ProductsDetailPage />,
   },
 ]);
 

@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { useAppDispatch, useAppSelector } from "../app/hooks";
 import { fetchProducts } from "../features/product/productsSlice";
+import { Link } from "react-router-dom";
 
 const ProductsPage = () => {
   const dispatch = useAppDispatch();
@@ -33,14 +34,12 @@ const ProductsPage = () => {
       </h1>
       <div className=" grid grid-cols-1 gap-3 p-3 m-auto justify-center items-center mt-3 md:grid-cols-2 lg:grid-cols-3">
         {products.map((product) => (
-          <div
-            key={product.id}
-            className="bg-white shadow-lg rounded-2xl p-6 border border-transparent cursor-pointer hover:border-teal-500"
-          >
-            <h2 className="font-bold text-lg">{product.title}</h2>
-            <p>₹{product.price}</p>
-           <link rel="stylesheet" href="" />
-          </div>
+          <Link key={product.id} to={`/products/${product.id}`}>
+            <div className="bg-white shadow-lg rounded-2xl p-6 border border-transparent cursor-pointer hover:border-teal-500">
+              <h2 className="font-bold text-lg">{product.title}</h2>
+              <p>₹{product.price}</p>
+            </div>
+          </Link>
         ))}
       </div>
     </>
